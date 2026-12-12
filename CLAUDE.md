@@ -16,6 +16,8 @@ Work follows the issue-driven loop in `SDD.md` (`/orient` → `/propose` → `/s
 
 **The repo is public, including its full git history.** Before adding anything confidential or personal beyond what's already published (first names, nicknames, photos, testimonials, club contact details), stop and warn the user, and recommend making the repo private or keeping the data out of the repo. That covers members' phone numbers, personal emails, addresses, dates of birth, payment/bank/WhatsApp details, registration or attendance records, health info, anything about minors, and club finances or internal notes. Secrets and API tokens never go in the repo; use Cloudflare Pages or GitHub secrets. Roadmap Phases 2 and 3 (registrations, payments, player stats) will need this decision at `/propose`.
 
+**The name: MerQify** (owner rule, 12 Dec 2026). The company name is always **MerQify**, capital M and capital Q: never a lower-case q, all capitals, or a limited-company suffix. Registration is in progress, so where a legal entity is needed write "Srikanth Gedela, trading as MerQify". Lowercase identifiers (`merqify.com`, repo names) stay as they are. Shared rule: MerQify/standards `CONSTITUTION.md`.
+
 ## Running locally
 
 ES modules and `fetch()` of the JSON files require an HTTP server (opening `index.html` via `file://` breaks content loading):
